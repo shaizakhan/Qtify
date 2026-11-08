@@ -1,0 +1,49 @@
+
+.songsSection {
+  width: 100%;
+  background-color: var(--color-black);
+}
+
+.tabs {
+  margin-bottom: 20px;
+  min-height: 40px;
+}
+
+.tabs :global(.MuiTabs-flexContainer) {
+  gap: 20px;
+}
+
+.tab {
+  color: var(--color-white) !important;
+  text-transform: none !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  min-width: auto !important;
+  min-height: 40px !important;
+  padding: 6px 12px !important;
+  opacity: 1 !important;
+}
+
+.tab:global(.Mui-selected) {
+  color: var(--color-white) !important;
+}
+
+.tabs :global(.MuiTabs-indicator) {
+  background-color: var(--color-primary);
+  height: 3px;
+  border-radius: 3px;
+}
+.tab {
+  color: var(--color-white) !important;
+  text-transform: none !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  min-width: auto !important;
+  min-height: 40px !important;
+  padding: 6px 12px !important;
+  opacity: 1 !important;
+}
+
+.tab:global(.Mui-selected) {
+  color: var(--color-white) !important;
+}
